@@ -1,0 +1,18 @@
+{
+  "name": "sql-scanner-dashboard",
+  "version": "1.0.0",
+  "description": "Async SQL injection vulnerability scanner with Flask dashboard",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/sql-scanner.git"
+  },
+  "keywords": [
+    "security",
+    "sql-injection",
+    "vulnerability-scanner",
+    "web-security",
+    "penetration-testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
